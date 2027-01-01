@@ -1,5 +1,4 @@
-![Uploading Gemini_Generated_Image_ad51f4edd0bf9fb6.jpeg…]()
-
+<img width="2688" height="1512" alt="Gemini_Generated_Image_ad51f4edd0bf9fb6" src="https://github.com/user-attachments/assets/9345a8d0-2ff4-4f6c-8448-f6b6f54556a8" />
 
 Houdini - Jarvis - AI Houdini Assistant MCP
 
