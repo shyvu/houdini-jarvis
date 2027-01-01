@@ -9,3 +9,6 @@ Requires agy, codex, claude mcp
 BETA
 
 Work in progress, first deployment soon.
+
+
+<img width="653" height="260" alt="image" src="https://github.com/user-attachments/assets/15fe85e2-74dd-478d-a523-f41b87032709" />
