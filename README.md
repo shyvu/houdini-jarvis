@@ -1,4 +1,5 @@
-![Uploading image.png…]()
+![Uploading Gemini_Generated_Image_ad51f4edd0bf9fb6.jpeg…]()
+
 
 Houdini - Jarvis - AI Houdini Assistant MCP
 
