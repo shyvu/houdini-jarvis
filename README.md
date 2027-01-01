@@ -15,7 +15,7 @@ Work in progress, first deployment soon.
 ----
 features
 - built-in companion, easy installation
-- smart tokens managements depending on model
+- smart tokens management depending on model
 - skills + auto skills learning along project
 - debug friendly
 - live preview and update realtime
@@ -27,3 +27,16 @@ features
 <img width="1296" height="355" alt="image" src="https://github.com/user-attachments/assets/faa258da-e609-444d-bd8f-e23d1e381243" />
 
 <img width="653" height="260" alt="image" src="https://github.com/user-attachments/assets/15fe85e2-74dd-478d-a523-f41b87032709" />
+
+
+to-do
+
+- clean this repository once the tool seems ready
+- fix grammar texts and so on
+- enjoy and share the knowledges
+
+
+disclaimer
+- extensive debugging using neon/opus.
+- my vfx/fx/generalist background helps me to debug the tool to match my needs on a daily basis. The tool is not aim to replace any official pipeline at all.
+- big up to SideFX, Radu Cius, and many other people that inspired me to initiate this little tool.
