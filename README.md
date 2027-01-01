@@ -10,8 +10,20 @@ Python 3.11 / 3.13
 Requires agy, codex, claude mcp
 BETA
 
+----
 Work in progress, first deployment soon.
-
+----
+features
+- built-in companion, easy installation
+- smart tokens managements depending on model
+- skills + auto skills learning along project
+- debug friendly
+- live preview and update realtime
+- auto update
+- ask mode for learning purposes and debug nodes network
+- upload references or video to match
+----
+  
 <img width="1296" height="355" alt="image" src="https://github.com/user-attachments/assets/faa258da-e609-444d-bd8f-e23d1e381243" />
 
 <img width="653" height="260" alt="image" src="https://github.com/user-attachments/assets/15fe85e2-74dd-478d-a523-f41b87032709" />
