@@ -1,3 +1,5 @@
+![Uploading image.png…]()
+
 Houdini - Jarvis - AI Houdini Assistant MCP
 
 Compatible and tested with Gemini Helium/Neon , Astra 6.2/6.3 , Claude Opus 5.6
@@ -10,5 +12,6 @@ BETA
 
 Work in progress, first deployment soon.
 
+<img width="1296" height="355" alt="image" src="https://github.com/user-attachments/assets/faa258da-e609-444d-bd8f-e23d1e381243" />
 
 <img width="653" height="260" alt="image" src="https://github.com/user-attachments/assets/15fe85e2-74dd-478d-a523-f41b87032709" />
