@@ -28,6 +28,8 @@ features
 
 <img width="653" height="260" alt="image" src="https://github.com/user-attachments/assets/15fe85e2-74dd-478d-a523-f41b87032709" />
 
+<img width="757" height="309" alt="image" src="https://github.com/user-attachments/assets/a7478b48-aaf1-4a7f-b51c-8a073e718321" />
+
 
 to-do
 
