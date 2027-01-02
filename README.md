@@ -55,7 +55,14 @@ Requires an MCP-compatible AI coding environment:
 | 💬 **Ask Mode** | Learn Houdini, inspect node networks, and debug setups interactively. |
 | 🎬 **Visual Reference Matching** | Use images and videos as references to guide procedural creation. |
 ----
-  
+
+## 🎬 Preview
+
+> [!NOTE]
+> **Work in Progress**
+>
+> Screenshots, workflow demonstrations, and video previews are currently being prepared.
+
 <img width="1296" height="355" alt="image" src="https://github.com/user-attachments/assets/faa258da-e609-444d-bd8f-e23d1e381243" />
 
 <img width="653" height="260" alt="image" src="https://github.com/user-attachments/assets/15fe85e2-74dd-478d-a523-f41b87032709" />
